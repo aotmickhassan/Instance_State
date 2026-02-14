@@ -1,0 +1,14 @@
+# tom = Turtle("turtle")
+# tom.color(colors[1])
+# tom.penup()
+# tom.goto(-230,-50)
+#
+# bob = Turtle("turtle")
+# bob.color(colors[2])
+# bob.penup()
+# bob.goto(-230,0)
+#
+# rob = Turtle("turtle")
+# rob.color(colors[3])
+# rob.penup()
+# rob.goto(-230,50)
